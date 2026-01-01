@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<payment_history>
+    <transaction>
+        <customer_name>Mohammed</customer_name>
+        <car_model>Honda Accord</car_model>
+        <total_paid>182.94</total_paid>
+        <timestamp>Wed Dec 31 00:51:01 EET 2025</timestamp>
+    </transaction>
+    <transaction>
+        <customer_name>Mohammed</customer_name>
+        <car_model>Ford Mustang</car_model>
+        <total_paid>362.94</total_paid>
+        <timestamp>Wed Dec 31 00:51:09 EET 2025</timestamp>
+    </transaction>
+    <transaction>
+        <customer_name>Mohammed</customer_name>
+        <car_model>Toyota Camry</car_model>
+        <total_paid>101.98</total_paid>
+        <timestamp>Wed Dec 31 10:18:25 EET 2025</timestamp>
+    </transaction>
+    <transaction>
+        <customer_name>Mohammed</customer_name>
+        <car_model>Toyota Camry</car_model>
+        <total_paid>152.97</total_paid>
+        <timestamp>Wed Dec 31 10:28:10 EET 2025</timestamp>
+    </transaction>
+</payment_history>
